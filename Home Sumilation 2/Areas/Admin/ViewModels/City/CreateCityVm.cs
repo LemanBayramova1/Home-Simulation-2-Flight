@@ -1,0 +1,13 @@
+﻿using System.ComponentModel.DataAnnotations;
+using Microsoft.AspNetCore.Mvc;
+
+namespace Home_Sumilation_2.Areas.Admin.ViewModels.City
+{
+    public record CreateCityVm
+    {
+        [Required(ErrorMessage = "Name is required")]
+        [StringLength(50, ErrorMessage = "Name must be max 50 characters")]
+        [MinLength(2, ErrorMessage = "Name must be min 2 characters")]
+        public string Name { get; set; }
+    }
+}
